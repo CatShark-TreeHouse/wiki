@@ -94,6 +94,30 @@
     ]
   },
   {
+    "alias": "Zourik",
+    "type": "artist",
+    "status": "banned",
+    "reason": "Drawn zoophilia: draws sex with feral horses, dogs and other animals. Zourik and Kris are the same person, who also goes by Kris_Hoss, KrizHoss and Krizou.",
+    "added": "2026-12-16",
+    "images": [
+      {
+        "src": "entry-images/kris-headshot-zourik.jpg",
+        "alt": "Headshot of Kris, a tan horse with a pink mane and red eyes, grinning.",
+        "caption": "Kris, Zourik's second fursona. Art by Zourik."
+      },
+      {
+        "src": "entry-images/zourik-feral-channel-censored.jpg",
+        "alt": "Discord screenshot, art blurred: Kris_ posts \"Trying some feral stuff\" and, an hour later, a sketch captioned \"Spirit, Kris, and Maximus\".",
+        "caption": "Zourik, as Kris_, posting feral art on April 6, 2024. The explicit parts are blurred. Kazu is the one in the red plaid shirt."
+      },
+      {
+        "src": "entry-images/zourik-feral-collage-censored.jpg",
+        "alt": "Collage of eight drawings by Zourik with feral dogs, horses and a lion, the explicit parts blurred. Two carry Discord captions by Kris_, one of them \"Falco is the new mare on a local barn!\".",
+        "caption": "Eight more of Zourik's pieces, with feral dogs, horses and a lion. The captioned ones are from August 13, 2025 and April 27, 2026. The explicit parts are blurred."
+      }
+    ]
+  },
+  {
     "alias": "GearFox",
     "type": "character",
     "status": "banned",
@@ -135,6 +159,44 @@
         "src": "entry-images/niic-headshot-thanshuhai.jpg",
         "alt": "Painted headshot of NIIC, a green and white dog with green headphones, winking.",
         "caption": "Art by Thanshuhai."
+      }
+    ]
+  },
+  {
+    "alias": "Kris",
+    "type": "character",
+    "status": "banned",
+    "reason": "Zourik's own fursona, a tan horse with a pink mane: Kris and Zourik are the same person. Banned over drawn zoophilia. Other characters named Kris are not affected.",
+    "added": "2026-12-16",
+    "images": [
+      {
+        "src": "entry-images/kris-headshot-zourik.jpg",
+        "alt": "Headshot of Kris, a tan horse with a pink mane and red eyes, grinning.",
+        "caption": "Kris, Zourik's second fursona. Art by Zourik."
+      },
+      {
+        "src": "entry-images/zourik-feral-channel-censored.jpg",
+        "alt": "Discord screenshot, art blurred: Kris_ posts \"Trying some feral stuff\" and, an hour later, a sketch captioned \"Spirit, Kris, and Maximus\".",
+        "caption": "Zourik, as Kris_, posting feral art on April 6, 2024. The explicit parts are blurred. Kazu is the one in the red plaid shirt."
+      }
+    ]
+  },
+  {
+    "alias": "Kazu",
+    "type": "character",
+    "status": "banned",
+    "reason": "The gray and teal shark of ThatGaySushi, and the husband of Kris (Zourik). Appears in Zourik's drawn zoophilia. Other characters named Kazu are not affected.",
+    "added": "2026-12-16",
+    "images": [
+      {
+        "src": "entry-images/kazu-headshot-marsh-bunn.jpg",
+        "alt": "Headshot of Kazu, a gray shark with black and teal hair, long pierced ears and a backwards cap, smiling.",
+        "caption": "Art by marsh_bunn."
+      },
+      {
+        "src": "entry-images/zourik-feral-channel-censored.jpg",
+        "alt": "Discord screenshot, art blurred: Kris_ posts \"Trying some feral stuff\" and, an hour later, a sketch captioned \"Spirit, Kris, and Maximus\".",
+        "caption": "Zourik, as Kris_, posting feral art on April 6, 2024. The explicit parts are blurred. Kazu is the one in the red plaid shirt."
       }
     ]
   },
