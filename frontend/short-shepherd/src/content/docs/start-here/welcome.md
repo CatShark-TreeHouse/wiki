@@ -4,7 +4,7 @@ description: What the CatShark TreeHouse network is, which chats and channels be
 ---
 
 **CatShark TreeHouse** is a network of adult furry chats and channels spread
-across Telegram, Discord, and VRChat, the continuation of the community previously
+across Telegram, Discord, VRChat, and Minecraft, the continuation of the community previously
 known as the _Zuri Cat Tree_ / _FurrK Network_. Same tree, new treehouse.
 
 First of all: a warm **welcome** to you.
@@ -24,6 +24,7 @@ nature of adult spaces. It is final and not going to change.
 | CatShark TreeHouse                       | Discord Server   |                                         [Join](https://discord.gg/sharkcorner) |
 | CatShark TreeHouse                       | VRChat Group     | [Join](https://vrchat.com/home/group/grp_45309de5-40b7-42f8-b6a6-51a9ae8c756f) |
 | [PNW Furs](/sections/pacific-northwest/) | Telegram Chat    |                                               [Join](https://t.me/CatSharkPNW) |
+| [Minecraft Server](/sections/minecraft/) | Minecraft Server |                                       [How to join](/sections/minecraft/#join) |
 
 ## Where to Go from Here
 

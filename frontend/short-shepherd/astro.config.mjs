@@ -87,6 +87,7 @@ export default defineConfig({
           label: "Sections",
           items: [
             { label: "Pacific Northwest", slug: "sections/pacific-northwest" },
+            { label: "Minecraft Server", slug: "sections/minecraft" },
           ],
         },
         { label: "Changelog", link: "/changelog/" },

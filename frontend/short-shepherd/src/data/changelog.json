@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-27",
+    "pr": 42,
+    "title": "The network has a Minecraft server",
+    "summary": "A modded Minecraft server opens at mc.catshark-treehouse.net:25567, with its own mod pack. The new Minecraft Server page, under Sections, explains how to set it up and join."
+  },
+  {
     "date": "2026-12-16",
     "pr": 40,
     "title": "Caylin is banned",
