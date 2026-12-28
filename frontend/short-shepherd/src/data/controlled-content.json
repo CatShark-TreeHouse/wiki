@@ -118,6 +118,30 @@
     ]
   },
   {
+    "alias": "GalenDhaelos",
+    "type": "artist",
+    "status": "banned",
+    "reason": "AI images (§ 15): shares AI-generated videos, made by friends, on their Telegram channel \"Da2p arts & whatevah\". Also goes by Da2p and Galen: galendhaelos on Bluesky and Telegram, galen on Fur Affinity.",
+    "added": "2026-12-28",
+    "images": [
+      {
+        "src": "entry-images/galendhaelos-headshot.jpg",
+        "alt": "Headshot of a brown-maned lion in a tan vest, in front of a larger grey lion.",
+        "caption": "From the GalenDhaelos profile picture on Bluesky."
+      },
+      {
+        "src": "entry-images/galendhaelos-fanai-video.jpg",
+        "alt": "Telegram post by Da2p arts & whatevah: a video of a glowing blue lioness, captioned \"FanAI video generated and edited by an old friend. Do you recognize the characters in it? Tomorrow the story behind these images!\"",
+        "caption": "The channel's own caption calls it a \"FanAI video generated and edited by an old friend\". Screenshot shared by Chrinosart on December 28, 2026."
+      },
+      {
+        "src": "entry-images/galendhaelos-armwrestling-video.jpg",
+        "alt": "Telegram post by Da2p arts & whatevah: a 15-second video of a lion and a cheetah arm wrestling in a tavern.",
+        "caption": "A second video on the channel, reported as AI by Chrinosart on December 28, 2026."
+      }
+    ]
+  },
+  {
     "alias": "GearFox",
     "type": "character",
     "status": "banned",
